@@ -94,9 +94,9 @@ public class MercadoPagoService {
         item.put("unit_price", order.getCostoTotal());
 
         Map<String, Object> backUrls = Map.of(
-            "success", frontendUrl + "/cobros?mp_status=approved&ticket=" + encodedTicket + "&metodo=" + encodedMethod,
-            "pending", frontendUrl + "/cobros?mp_status=pending&ticket=" + encodedTicket + "&metodo=" + encodedMethod,
-            "failure", frontendUrl + "/cobros?mp_status=failure&ticket=" + encodedTicket + "&metodo=" + encodedMethod
+            "success", frontendUrl + "/pago-confirmado?mp_status=approved&ticket=" + encodedTicket + "&metodo=" + encodedMethod,
+            "pending", frontendUrl + "/pago-confirmado?mp_status=pending&ticket=" + encodedTicket + "&metodo=" + encodedMethod,
+            "failure", frontendUrl + "/pago-confirmado?mp_status=failure&ticket=" + encodedTicket + "&metodo=" + encodedMethod
         );
 
         Map<String, Object> payload = new HashMap<>();
